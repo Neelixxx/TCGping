@@ -1,0 +1,50 @@
+{
+  "configVersion": 0,
+  "apple": {
+    "copyright": "2026 TCGping",
+    "categories": ["SHOPPING", "SOCIAL_NETWORKING"],
+    "info": {
+      "en-US": {
+        "title": "TCGping",
+        "subtitle": "Local TCG Restock Alerts",
+        "description": "TCGping helps trading card collectors find local restocks, share store pings, track trusted restock patterns, and connect with nearby collectors for buying, selling, and trading.\n\nKEY FEATURES:\n- Local restock pings for Pokemon, One Piece, Lorcana, Magic, Yu-Gi-Oh!, and more\n- Front-door line alerts before retail stores open\n- In-stock indicators for shelf pickup or behind-counter purchase\n- Community thumbs up/down confidence signals\n- Store heatmaps that surface likely restock windows\n- Collector profiles with ratings, review history, favorite TCG, and level ranks\n- Marketplace listings for sale, trade, or both\n- Item photos, listing comments, and completed-transaction ratings\n\nTCGping is an independent collector community and is not affiliated with, endorsed by, or sponsored by any trading card publisher, retailer, or marketplace.",
+        "keywords": ["tcg,cards,pokemon,restock,trading,collectors,marketplace,onepiece,lorcana"],
+        "releaseNotes": "Initial launch of TCGping for local TCG restock alerts, collector profiles, ratings, and marketplace listings.",
+        "promoText": "Find local trading card restocks and connect with nearby collectors.",
+        "privacyPolicyUrl": "https://tcgping.app/privacy",
+        "supportUrl": "https://tcgping.app/support",
+        "marketingUrl": "https://tcgping.app"
+      }
+    },
+    "advisory": {
+      "alcoholTobaccoOrDrugUseOrReferences": "NONE",
+      "gamblingSimulated": "NONE",
+      "medicalOrTreatmentInformation": "NONE",
+      "profanityOrCrudeHumor": "NONE",
+      "sexualContentGraphicAndNudity": "NONE",
+      "sexualContentOrNudity": "NONE",
+      "horrorOrFearThemes": "NONE",
+      "matureOrSuggestiveThemes": "NONE",
+      "violenceCartoonOrFantasy": "NONE",
+      "violenceRealistic": "NONE",
+      "violenceRealisticProlongedGraphicOrSadistic": "NONE",
+      "contests": "NONE",
+      "gambling": false,
+      "unrestrictedWebAccess": false,
+      "seventeenPlus": false
+    },
+    "release": {
+      "automaticRelease": false,
+      "phasedRelease": true
+    },
+    "review": {
+      "firstName": "TCGping",
+      "lastName": "Team",
+      "email": "support@tcgping.app",
+      "phone": "+1 555-000-0000",
+      "demoUsername": "review@tcgping.app",
+      "demoPassword": "ReviewPass2026!",
+      "notes": "Use the demo account to review restock pings, marketplace listings, comments, profiles, ratings, and location/photo permission prompts. Location is used only to verify local restock pings."
+    }
+  }
+}
